@@ -1,0 +1,33 @@
+{
+  "updated": "2026-12-03",
+  "city": "Zagreb",
+  "companies": [
+    {
+      "id": "eko-taxi",
+      "name": "Eko Taxi",
+      "phone": "1414",
+      "website": "https://ekotaxi.hr",
+      "startPrice": 2.50,
+      "pricePerKm": 1.10,
+      "waitingPerHour": 12.00
+    },
+    {
+      "id": "radio-taxi-zagreb",
+      "name": "Radio Taxi Zagreb",
+      "phone": "1717",
+      "website": "https://radiotaxizagreb.com",
+      "startPrice": 2.00,
+      "pricePerKm": 1.00,
+      "waitingPerHour": 11.00
+    },
+    {
+      "id": "wizi",
+      "name": "Wizi",
+      "phone": "1212",
+      "startPrice": 2.00,
+      "pricePerKm": 1.00,
+      "waitingPerHour": 10.00,
+      "minimumFare": 4.00
+    }
+  ]
+}
